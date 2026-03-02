@@ -1,0 +1,257 @@
+Country Name,Year,Pollution Level (PM2.5)
+Hong Kong,1960,45
+Hong Kong,1961,11
+Hong Kong,1962,18
+Hong Kong,1963,15
+Hong Kong,1964,10
+Hong Kong,1965,20
+Hong Kong,1966,26
+Hong Kong,1967,31
+Hong Kong,1968,38
+Hong Kong,1969,31
+Hong Kong,1970,38
+Hong Kong,1971,13
+Hong Kong,1972,45
+Hong Kong,1973,48
+Hong Kong,1974,21
+Hong Kong,1975,28
+Hong Kong,1976,25
+Hong Kong,1977,25
+Hong Kong,1978,10
+Hong Kong,1979,25
+Hong Kong,1980,43
+Hong Kong,1981,47
+Hong Kong,1982,34
+Hong Kong,1983,41
+Hong Kong,1984,44
+Hong Kong,1985,20
+Hong Kong,1986,49
+Hong Kong,1987,40
+Hong Kong,1988,47
+Hong Kong,1989,14
+Hong Kong,1990,36
+Hong Kong,1991,29
+Hong Kong,1992,33
+Hong Kong,1993,23
+Hong Kong,1994,35
+Hong Kong,1995,30
+Hong Kong,1996,43
+Hong Kong,1997,46
+Hong Kong,1998,43
+Hong Kong,1999,31
+Hong Kong,2000,13
+Hong Kong,2001,45
+Hong Kong,2002,36
+Hong Kong,2003,24
+Hong Kong,2004,40
+Hong Kong,2005,22
+Hong Kong,2006,29
+Hong Kong,2007,45
+Hong Kong,2008,38
+Hong Kong,2009,21
+Hong Kong,2010,13
+Hong Kong,2011,13
+Hong Kong,2012,23
+Hong Kong,2013,37
+Hong Kong,2014,10
+Hong Kong,2015,35
+Hong Kong,2016,15
+Hong Kong,2017,41
+Hong Kong,2018,40
+Hong Kong,2019,28
+Hong Kong,2020,41
+Hong Kong,2021,41
+Hong Kong,2022,45
+Hong Kong,2023,43
+Singapore,1960,34
+Singapore,1961,18
+Singapore,1962,20
+Singapore,1963,48
+Singapore,1964,26
+Singapore,1965,33
+Singapore,1966,47
+Singapore,1967,14
+Singapore,1968,24
+Singapore,1969,13
+Singapore,1970,30
+Singapore,1971,39
+Singapore,1972,49
+Singapore,1973,14
+Singapore,1974,10
+Singapore,1975,22
+Singapore,1976,47
+Singapore,1977,18
+Singapore,1978,17
+Singapore,1979,42
+Singapore,1980,45
+Singapore,1981,26
+Singapore,1982,28
+Singapore,1983,43
+Singapore,1984,32
+Singapore,1985,19
+Singapore,1986,10
+Singapore,1987,22
+Singapore,1988,12
+Singapore,1989,18
+Singapore,1990,48
+Singapore,1991,13
+Singapore,1992,38
+Singapore,1993,25
+Singapore,1994,26
+Singapore,1995,34
+Singapore,1996,49
+Singapore,1997,21
+Singapore,1998,45
+Singapore,1999,39
+Singapore,2000,39
+Singapore,2001,47
+Singapore,2002,43
+Singapore,2003,33
+Singapore,2004,31
+Singapore,2005,31
+Singapore,2006,23
+Singapore,2007,13
+Singapore,2008,20
+Singapore,2009,23
+Singapore,2010,27
+Singapore,2011,30
+Singapore,2012,10
+Singapore,2013,24
+Singapore,2014,13
+Singapore,2015,35
+Singapore,2016,17
+Singapore,2017,10
+Singapore,2018,30
+Singapore,2019,23
+Singapore,2020,30
+Singapore,2021,16
+Singapore,2022,27
+Singapore,2023,46
+South Korea,1960,20
+South Korea,1961,30
+South Korea,1962,37
+South Korea,1963,45
+South Korea,1964,16
+South Korea,1965,41
+South Korea,1966,17
+South Korea,1967,15
+South Korea,1968,13
+South Korea,1969,38
+South Korea,1970,16
+South Korea,1971,15
+South Korea,1972,35
+South Korea,1973,29
+South Korea,1974,20
+South Korea,1975,23
+South Korea,1976,24
+South Korea,1977,47
+South Korea,1978,41
+South Korea,1979,31
+South Korea,1980,22
+South Korea,1981,38
+South Korea,1982,14
+South Korea,1983,41
+South Korea,1984,45
+South Korea,1985,12
+South Korea,1986,36
+South Korea,1987,10
+South Korea,1988,39
+South Korea,1989,39
+South Korea,1990,26
+South Korea,1991,33
+South Korea,1992,49
+South Korea,1993,47
+South Korea,1994,11
+South Korea,1995,36
+South Korea,1996,43
+South Korea,1997,35
+South Korea,1998,11
+South Korea,1999,15
+South Korea,2000,24
+South Korea,2001,39
+South Korea,2002,48
+South Korea,2003,12
+South Korea,2004,11
+South Korea,2005,34
+South Korea,2006,48
+South Korea,2007,46
+South Korea,2008,46
+South Korea,2009,33
+South Korea,2010,28
+South Korea,2011,26
+South Korea,2012,27
+South Korea,2013,38
+South Korea,2014,32
+South Korea,2015,12
+South Korea,2016,19
+South Korea,2017,36
+South Korea,2018,22
+South Korea,2019,37
+South Korea,2020,26
+South Korea,2021,39
+South Korea,2022,40
+South Korea,2023,21
+Taiwan,1960,34
+Taiwan,1961,24
+Taiwan,1962,47
+Taiwan,1963,14
+Taiwan,1964,49
+Taiwan,1965,19
+Taiwan,1966,14
+Taiwan,1967,47
+Taiwan,1968,27
+Taiwan,1969,17
+Taiwan,1970,43
+Taiwan,1971,33
+Taiwan,1972,28
+Taiwan,1973,11
+Taiwan,1974,21
+Taiwan,1975,11
+Taiwan,1976,15
+Taiwan,1977,20
+Taiwan,1978,13
+Taiwan,1979,48
+Taiwan,1980,21
+Taiwan,1981,21
+Taiwan,1982,22
+Taiwan,1983,17
+Taiwan,1984,17
+Taiwan,1985,36
+Taiwan,1986,15
+Taiwan,1987,24
+Taiwan,1988,21
+Taiwan,1989,47
+Taiwan,1990,42
+Taiwan,1991,13
+Taiwan,1992,30
+Taiwan,1993,32
+Taiwan,1994,38
+Taiwan,1995,28
+Taiwan,1996,33
+Taiwan,1997,35
+Taiwan,1998,13
+Taiwan,1999,11
+Taiwan,2000,37
+Taiwan,2001,43
+Taiwan,2002,28
+Taiwan,2003,13
+Taiwan,2004,47
+Taiwan,2005,13
+Taiwan,2006,31
+Taiwan,2007,25
+Taiwan,2008,28
+Taiwan,2009,16
+Taiwan,2010,43
+Taiwan,2011,49
+Taiwan,2012,19
+Taiwan,2013,18
+Taiwan,2014,18
+Taiwan,2015,20
+Taiwan,2016,22
+Taiwan,2017,41
+Taiwan,2018,28
+Taiwan,2019,11
+Taiwan,2020,42
+Taiwan,2021,21
+Taiwan,2022,29
+Taiwan,2023,21

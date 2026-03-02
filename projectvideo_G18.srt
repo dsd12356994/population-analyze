@@ -1,0 +1,500 @@
+1
+00:03:50,300 --> 00:03:52,966
+we can compare the model predictions
+
+2
+00:03:50,300 --> 00:03:53,000
+we can compare the model predictions
+
+3
+00:03:48,600 --> 00:03:50,833
+and through all of these models
+
+4
+00:02:21,266 --> 00:02:24,733
+the primary aim of this project is to utilize Python
+
+5
+00:02:24,733 --> 00:02:27,633
+programming to develop population growth models for
+
+6
+00:02:27,633 --> 00:02:28,866
+the Asian Tigers
+
+7
+00:02:28,900 --> 00:02:31,266
+Hong Kong Singapore South Korea and Taiwan
+
+8
+00:02:31,433 --> 00:02:34,633
+by employing Python the objective is to analyze
+
+9
+00:02:34,700 --> 00:02:37,633
+and predict population trends in these regions
+
+10
+00:02:37,700 --> 00:02:40,100
+offering crucial insights for construction
+
+11
+00:02:40,100 --> 00:02:42,066
+engineering and urban planning
+
+12
+00:02:42,400 --> 00:02:43,233
+grasping this
+
+13
+00:02:43,233 --> 00:02:46,400
+trend is essential for infrastructure development
+
+14
+00:02:46,500 --> 00:02:50,200
+resource allocation and policy formulation in rapidly
+
+15
+00:02:50,200 --> 00:02:52,166
+urbanizing areas
+
+16
+00:00:28,733 --> 00:00:31,566
+government intervention and having investments in
+
+17
+00:00:31,566 --> 00:00:33,366
+education and infrastructure
+
+18
+00:00:33,500 --> 00:00:34,266
+transform their
+
+19
+00:00:34,266 --> 00:00:37,800
+economies and shifted global economic power toward Asia
+
+20
+00:00:38,733 --> 00:00:40,566
+secondly the problem statement
+
+21
+00:00:40,966 --> 00:00:43,733
+population growth modeling is vital in construction
+
+22
+00:00:14,366 --> 00:00:17,066
+the four Asian tigers Hong Kong Singapore
+
+23
+00:00:17,066 --> 00:00:18,500
+South Korea and Taiwan
+
+24
+00:00:18,500 --> 00:00:20,866
+were key drivers of global growth from the 1950s
+
+25
+00:00:20,866 --> 00:00:24,433
+to the 1990s they rapidly industrialized
+
+26
+00:00:24,433 --> 00:00:27,366
+often growing at over 6 percent annually
+
+27
+00:00:28,633 --> 00:00:29,833
+strategies like export led-growth
+
+28
+00:00:43,733 --> 00:00:46,866
+engineering especially for the four Asian Tigers
+
+29
+00:00:47,133 --> 00:00:50,200
+these regions have seen massive population spikes
+
+30
+00:00:50,266 --> 00:00:52,666
+putting immense strain on infrastructure
+
+31
+00:00:52,666 --> 00:00:54,333
+housing and urban planning
+
+32
+00:00:54,333 --> 00:00:57,100
+with its world leading population density of over 6
+
+33
+00:00:57,100 --> 00:00:59,133
+000 people per square kilometer
+
+34
+00:00:59,366 --> 00:01:00,533
+needs efficient space
+
+35
+00:01:00,533 --> 00:01:02,566
+management and vertical expansion
+
+36
+00:01:02,966 --> 00:01:06,066
+Singapore at about 8 000 people per square kilometer
+
+37
+00:01:06,066 --> 00:01:07,466
+fits similar hard roles
+
+38
+00:01:11,033 --> 00:01:13,666
+South Korea's urban areas like Seoul
+
+39
+00:01:14,000 --> 00:01:15,400
+have grown rapidly
+
+40
+00:01:15,600 --> 00:01:18,800
+demanding precise models for infrastructure
+
+41
+00:01:19,033 --> 00:01:21,166
+Taiwan's urbanization boasts
+
+42
+00:01:21,600 --> 00:01:23,633
+housing and infrastructure demand
+
+43
+00:01:23,700 --> 00:01:24,700
+crucial for sustainable growth
+
+44
+00:01:25,600 --> 00:01:27,833
+the primary source of data of our
+
+45
+00:01:27,833 --> 00:01:29,733
+analysis is a World Bank
+
+46
+00:01:30,000 --> 00:01:31,466
+which provides comprehensive
+
+47
+00:01:32,733 --> 00:01:34,133
+necessary for our study
+
+48
+00:01:34,133 --> 00:01:36,166
+and also the economic data
+
+49
+00:01:36,666 --> 00:01:38,633
+this data set includes annual
+
+50
+00:01:38,666 --> 00:01:40,533
+population figures to each region
+
+51
+00:01:40,633 --> 00:01:43,433
+allowing us to scrutinize gross trends over time
+
+52
+00:01:43,800 --> 00:01:45,000
+once acquired
+
+53
+00:01:45,366 --> 00:01:48,566
+the data is loaded into a Panda data frame
+
+54
+00:01:48,566 --> 00:01:51,466
+ensuring that the first row is treated as headers
+
+55
+00:01:51,866 --> 00:01:53,633
+and compassing the names of the ancient
+
+56
+00:01:53,666 --> 00:01:55,866
+tigers and corresponding years
+
+57
+00:01:59,300 --> 00:02:00,900
+on the four regions of interest
+
+58
+00:02:01,166 --> 00:02:02,100
+this involves
+
+59
+00:02:02,400 --> 00:02:05,100
+flittering the data frame and transposing it
+
+60
+00:02:05,166 --> 00:02:06,766
+so that years become the index
+
+61
+00:02:06,766 --> 00:02:08,033
+that the names of the four
+
+62
+00:02:08,100 --> 00:02:10,500
+Asian tigers become column haters
+
+63
+00:02:10,933 --> 00:02:14,233
+the structed approach facilities efficient data
+
+64
+00:02:14,266 --> 00:02:16,433
+manipulation and modeling
+
+65
+00:02:16,433 --> 00:02:20,266
+and sets the foundation for subsequent analysis and
+
+66
+00:02:20,466 --> 00:02:21,500
+visualization
+
+67
+00:02:53,966 --> 00:02:57,366
+I will introduce three predictions of our research
+
+68
+00:02:57,566 --> 00:02:58,733
+in this research
+
+69
+00:02:58,733 --> 00:03:01,166
+we dive into the population growth of the four
+
+70
+00:03:01,166 --> 00:03:02,133
+ancient tigers
+
+71
+00:03:02,366 --> 00:03:05,533
+Hong Kong Singapore South Korea and Taiwan
+
+72
+00:03:05,633 --> 00:03:07,833
+we use three mathematical motors
+
+73
+00:03:07,966 --> 00:03:11,333
+exponential growth polynomial and gums
+
+74
+00:03:12,166 --> 00:03:15,066
+to protect their future populations
+
+75
+00:03:15,066 --> 00:03:18,133
+each model's predictions are shown in graphs alongside
+
+76
+00:03:18,133 --> 00:03:19,566
+real population data
+
+77
+00:03:19,866 --> 00:03:21,466
+marked by blue dots
+
+78
+00:03:22,066 --> 00:03:25,166
+these graphs help us compare modal predictions
+
+79
+00:03:25,166 --> 00:03:26,533
+with extra numbers
+
+80
+00:03:26,966 --> 00:03:28,433
+they also let us say
+
+81
+00:03:28,533 --> 00:03:31,633
+how where each model captures population trends
+
+82
+00:03:31,633 --> 00:03:34,533
+in those rapidly gross regions
+
+83
+00:03:34,633 --> 00:03:37,700
+this compution in these graphs below
+
+84
+00:03:39,333 --> 00:03:43,333
+by discovering population growth in Hong Kong Singapore
+
+85
+00:03:43,566 --> 00:03:45,533
+South Korea and Taiwan
+
+86
+00:03:45,566 --> 00:03:48,700
+we use three models to predict their future sizes
+
+87
+00:03:53,300 --> 00:03:54,400
+to the real data
+
+88
+00:03:55,466 --> 00:03:58,900
+beyond those our study aims is to guide infrastructure
+
+89
+00:03:58,966 --> 00:04:01,333
+resources and decisions
+
+90
+00:04:01,900 --> 00:04:03,600
+which how demographics impact
+
+91
+00:04:03,933 --> 00:04:06,633
+urban planning in these key economics
+
+92
+00:00:00,800 --> 00:00:01,300
+our
+
+93
+00:00:01,300 --> 00:00:05,300
+group project is integration of AI techniques in Pyson
+
+94
+00:00:05,366 --> 00:00:09,200
+for Population Gross Modeling Construction Engineering
+
+95
+00:00:09,333 --> 00:00:11,700
+a key study of the Asian Tigers
+
+96
+00:00:12,266 --> 00:00:14,200
+first I will introduce the background
+
+97
+00:01:07,400 --> 00:01:10,166
+needing innovative planning to stay a global hub
+
+98
+00:01:22,900 --> 00:01:23,700
+making population modeling
+
+99
+00:01:31,333 --> 00:01:32,700
+historical population data
+
+100
+00:01:34,133 --> 00:01:36,233
+and also the economic data
+
+101
+00:01:48,566 --> 00:01:50,433
+ensuring that the first row is treated
+
+102
+00:01:50,466 --> 00:01:53,666
+as headers and compassing the names of the ancient
+
+103
+00:01:55,733 --> 00:01:58,900
+the data is then processed to focus exclusively
+
+104
+00:03:55,433 --> 00:03:58,900
+beyond those our study aims is to guide infrastructure
+
+105
+00:04:03,933 --> 00:04:06,633
+urban planning in these key economics
+
+106
+00:04:08,000 --> 00:04:10,166
+the image displays two graphs
+
+107
+00:04:10,166 --> 00:04:12,433
+evaluating modal performance
+
+108
+00:04:26,500 --> 00:04:27,733
+in conclusion
+
+109
+00:04:27,766 --> 00:04:30,066
+this study on population growth
+
+110
+00:04:30,200 --> 00:04:31,533
+projections
+
+111
+00:04:35,200 --> 00:04:39,833
+statical approaches and sensitive analysts offers
+
+112
+00:04:40,100 --> 00:04:43,133
+crucial insights for urban planning and design
+
+113
+00:04:43,500 --> 00:04:46,066
+the future research should focus on
+
+114
+00:04:46,366 --> 00:04:48,900
+refining these models with new data
+
+115
+00:04:49,100 --> 00:04:52,400
+exploring the impact of emerging trends
+
+116
+00:04:52,533 --> 00:04:55,066
+and expanding the study to
+
+117
+00:04:55,266 --> 00:04:58,833
+other rapidly organizing regions
+
+118
+00:00:28,633 --> 00:00:29,833
+strategies like export LED growth
+
+119
+00:01:11,033 --> 00:01:13,666
+South Korea's urban areas like seal
+
+120
+00:04:10,166 --> 00:04:12,466
+evaluating modal performance
+
+121
+00:04:12,600 --> 00:04:16,166
+for Singapore Hong Kong South Korea and Taiwan
+
+122
+00:04:16,266 --> 00:04:20,700
+the first graph shows main absolute era which is Mae
+
+123
+00:04:20,800 --> 00:04:24,733
+revealing that Hong Kong and Singapore have higher eras
+
+124
+00:04:24,866 --> 00:04:25,933
+compared to South Korea and Taiwan
+
+125
+00:04:31,466 --> 00:04:35,066
+in four Asian tigers using mathematical models
+
